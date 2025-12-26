@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Espelhamento de tela</string>
+    <string name="tile_label">Alterar resolução</string>
+
+    <string name="dialog_title_resolution">Ajustar resolução da tela</string>
+    <string name="dialog_title_error">Acesso Negado</string>
+    <string name="root_denied_message">Acesso ao root negado. Este aplicativo precisa de permissões de superusuário para alterar a resolução.</string>
+    <string name="root_success">Resolução aplicada com sucesso!</string>
+    <string name="root_failure">Falha ao aplicar resolução.</string>
+
+    <string name="btn_ok">OK</string>
+    <string name="btn_cancel">Cancelar</string>
+
+    <string name="res_default">Padrão</string>
+    <string name="res_4k">4K (2160p)</string>
+    <string name="res_2k">2K (1440p)</string>
+    <string name="res_1080p">1080p</string>
+    <string name="res_720p">720p</string>
+</resources>
