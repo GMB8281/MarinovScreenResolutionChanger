@@ -1,6 +1,8 @@
 <resources>
     <string name="app_name">Espelhamento de tela</string>
     <string name="tile_label">Alterar resolução</string>
+    <string name="screen_off_tile_label">Só tela externa</string>
+
 
     <string name="dialog_title_resolution">Ajustar resolução da tela</string>
     <string name="dialog_title_error">Acesso Negado</string>

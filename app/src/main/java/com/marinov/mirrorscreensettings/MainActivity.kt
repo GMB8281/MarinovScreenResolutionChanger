@@ -1,12 +1,19 @@
 package com.marinov.mirrorscreensettings
 
+import android.Manifest
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
+import android.net.Uri
+import android.os.Build
 import android.os.Bundle
+import android.os.PowerManager
+import android.provider.Settings
 import android.util.DisplayMetrics
 import android.view.WindowManager
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
@@ -20,17 +27,38 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.core.content.ContextCompat
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
 class MainActivity : ComponentActivity() {
+
+    // Launcher para notificações (Android 13+)
+    private val requestNotificationPermissionLauncher = registerForActivityResult(
+        ActivityResultContracts.RequestPermission()
+    ) { isGranted ->
+        // Não fazemos nada com o resultado, apenas seguimos
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
         setContent {
             MaterialTheme {
                 Box(modifier = Modifier.fillMaxSize()) {
-                    ResolutionApp()
+                    ResolutionApp(
+                        onRequestNotificationPermission = {
+                            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                                requestNotificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+                            }
+                        },
+                        onRequestBatteryOptimizations = {
+                            val intent = Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS).apply {
+                                data = Uri.parse("package:$packageName")
+                            }
+                            startActivity(intent)
+                        }
+                    )
                 }
             }
         }
@@ -38,11 +66,17 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-fun ResolutionApp() {
+fun ResolutionApp(
+    onRequestNotificationPermission: () -> Unit,
+    onRequestBatteryOptimizations: () -> Unit
+) {
     val context = LocalContext.current
     var showRootDeniedDialog by remember { mutableStateOf(false) }
     var showResolutionDialog by remember { mutableStateOf(true) }
     var hasRoot by remember { mutableStateOf(false) }
+
+    // Controla se já solicitamos as permissões nesta sessão
+    var permissionsRequested by remember { mutableStateOf(false) }
 
     LaunchedEffect(Unit) {
         val rootResult = withContext(Dispatchers.IO) {
@@ -52,6 +86,27 @@ fun ResolutionApp() {
         if (!rootResult) {
             showRootDeniedDialog = true
             showResolutionDialog = false
+        }
+    }
+
+    // Quando o root for confirmado, pedimos as permissões uma vez
+    LaunchedEffect(hasRoot) {
+        if (hasRoot && !permissionsRequested) {
+            // Notificações (Android 13+)
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                if (ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS)
+                    != PackageManager.PERMISSION_GRANTED) {
+                    onRequestNotificationPermission()
+                }
+            }
+
+            // Otimização de bateria (qualquer versão)
+            val pm = context.getSystemService(Context.POWER_SERVICE) as PowerManager
+            if (!pm.isIgnoringBatteryOptimizations(context.packageName)) {
+                onRequestBatteryOptimizations()
+            }
+
+            permissionsRequested = true
         }
     }
 
@@ -82,6 +137,7 @@ fun ResolutionApp() {
     }
 }
 
+// A função ResolutionSelectionDialog permanece IGUAL ao seu código original
 @Composable
 fun ResolutionSelectionDialog(
     onDismiss: () -> Unit,
@@ -96,7 +152,6 @@ fun ResolutionSelectionDialog(
         stringResource(R.string.res_720p) to "720x1280"
     )
 
-    // Lógica robusta para detectar a resolução ignorando a orientação (rotação)
     val initialOption = remember {
         val wm = context.getSystemService(Context.WINDOW_SERVICE) as WindowManager
         val metrics = DisplayMetrics()
@@ -106,21 +161,17 @@ fun ResolutionSelectionDialog(
         val w = metrics.widthPixels
         val h = metrics.heightPixels
 
-        // Compara os valores independentemente da ordem (largura x altura ou altura x largura)
-        // Isso evita erros de detecção quando o dispositivo rotaciona em 4K
         options.find { (_, resValue) ->
             if (resValue == "wm size reset") return@find false
-
             val dims = resValue.split("x")
             if (dims.size == 2) {
                 val optW = dims[0].toInt()
                 val optH = dims[1].toInt()
-
                 (w == optW && h == optH) || (w == optH && h == optW)
             } else {
                 false
             }
-        } ?: options[0] // Fallback para "Padrão"
+        } ?: options[0]
     }
 
     val (selectedOption, onOptionSelected) = remember { mutableStateOf(initialOption) }
@@ -165,7 +216,6 @@ fun ResolutionSelectionDialog(
         confirmButton = {
             Button(
                 onClick = {
-                    // Se for a opção de reset, envia o comando de reset, senão monta o comando wm size
                     val finalCommand = if (selectedOption.second == "wm size reset") {
                         selectedOption.second
                     } else {
