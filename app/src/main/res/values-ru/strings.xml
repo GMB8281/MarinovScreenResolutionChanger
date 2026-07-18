@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Дублирование экрана</string>
+    <string name="tile_label">Изменить разрешение</string>
+    <string name="screen_off_tile_label">Только внешний экран</string>
+    <string name="dialog_title_aspect">Выбрать соотношение сторон</string>
+    <string name="dialog_title_error">Доступ запрещен</string>
+    <string name="root_denied_message">Этому приложению требуются права суперпользователя.</string>
+    <string name="error_resolution">Не удалось получить разрешение устройства.</string>
+    <string name="btn_ok">ОК</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_internal_display">Внутренний экран</string>
+    <string name="btn_monitor_16_9">Внешний монитор (16:9)</string>
+    <string name="btn_monitor_16_10">Внешний монитор (16:10)</string>
+    <string name="btn_monitor_21_9">Широкоформатный монитор (21:9)</string>
+    <string name="notification_channel_name">Монитор магнитного чехла</string>
+    <string name="notification_channel_description">Отслеживает ручное включение или выключение экрана</string>
+    <string name="notification_title">Управление чехлом активно</string>
+    <string name="notification_text">Магнитный чехол игнорируется, пока экран выключен.</string>
+</resources>

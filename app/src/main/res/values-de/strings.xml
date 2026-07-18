@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Bildschirmspiegelung</string>
+    <string name="tile_label">Auflösung ändern</string>
+    <string name="screen_off_tile_label">Nur externer Bildschirm</string>
+    <string name="dialog_title_aspect">Seitenverhältnis wählen</string>
+    <string name="dialog_title_error">Zugriff verweigert</string>
+    <string name="root_denied_message">Diese App benötigt Superuser-Rechte.</string>
+    <string name="error_resolution">Geräteauflösung konnte nicht abgerufen werden.</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_cancel">Abbrechen</string>
+    <string name="btn_internal_display">Internes Display</string>
+    <string name="btn_monitor_16_9">Externer Monitor (16:9)</string>
+    <string name="btn_monitor_16_10">Externer Monitor (16:10)</string>
+    <string name="btn_monitor_21_9">Ultrawide-Monitor (21:9)</string>
+    <string name="notification_channel_name">Magnetabdeckungs-Monitor</string>
+    <string name="notification_channel_description">Überwacht, wann der Bildschirm manuell ein- oder ausgeschaltet wird</string>
+    <string name="notification_title">Abdeckungssteuerung aktiv</string>
+    <string name="notification_text">Die Magnetabdeckung wird ignoriert, während der Bildschirm ausgeschaltet ist.</string>
+</resources>

@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Duplicazione Schermo</string>
+    <string name="tile_label">Cambia Risoluzione</string>
+    <string name="screen_off_tile_label">Solo Schermo Esterno</string>
+    <string name="dialog_title_aspect">Scegli Proporzioni</string>
+    <string name="dialog_title_error">Accesso Negato</string>
+    <string name="root_denied_message">Questa app richiede i permessi di root.</string>
+    <string name="error_resolution">Impossibile ottenere la risoluzione del dispositivo.</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_cancel">Annulla</string>
+    <string name="btn_internal_display">Schermo Interno</string>
+    <string name="btn_monitor_16_9">Monitor Esterno (16:9)</string>
+    <string name="btn_monitor_16_10">Monitor Esterno (16:10)</string>
+    <string name="btn_monitor_21_9">Monitor Ultrawide (21:9)</string>
+    <string name="notification_channel_name">Monitor Cover Magnetica</string>
+    <string name="notification_channel_description">Monitora quando lo schermo viene acceso o spento manualmente</string>
+    <string name="notification_title">Controllo Cover Attivo</string>
+    <string name="notification_text">La cover magnetica viene ignorata mentre lo schermo è spento.</string>
+</resources>

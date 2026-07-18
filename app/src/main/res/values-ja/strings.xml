@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">画面ミラーリング</string>
+    <string name="tile_label">解像度を変更</string>
+    <string name="screen_off_tile_label">外部画面のみ</string>
+    <string name="dialog_title_aspect">アスペクト比を選択</string>
+    <string name="dialog_title_error">アクセス拒否</string>
+    <string name="root_denied_message">このアプリにはスーパーユーザー権限が必要です。</string>
+    <string name="error_resolution">デバイスの解像度を取得できませんでした。</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_cancel">キャンセル</string>
+    <string name="btn_internal_display">内部ディスプレイ</string>
+    <string name="btn_monitor_16_9">外部モニター (16:9)</string>
+    <string name="btn_monitor_16_10">外部モニター (16:10)</string>
+    <string name="btn_monitor_21_9">ウルトラワイドモニター (21:9)</string>
+    <string name="notification_channel_name">磁気カバーモニター</string>
+    <string name="notification_channel_description">画面が手動でオンまたはオフにされたことを監視します</string>
+    <string name="notification_title">カバー制御がアクティブ</string>
+    <string name="notification_text">画面がオフの間、磁気カバーは無視されます。</string>
+</resources>

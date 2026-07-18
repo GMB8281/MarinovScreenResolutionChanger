@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Phản chiếu màn hình</string>
+    <string name="tile_label">Thay đổi độ phân giải</string>
+    <string name="screen_off_tile_label">Chỉ màn hình ngoài</string>
+    <string name="dialog_title_aspect">Chọn tỷ lệ khung hình</string>
+    <string name="dialog_title_error">Từ chối truy cập</string>
+    <string name="root_denied_message">Ứng dụng này cần quyền siêu người dùng (root).</string>
+    <string name="error_resolution">Không thể lấy độ phân giải thiết bị.</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_cancel">Hủy</string>
+    <string name="btn_internal_display">Màn hình trong</string>
+    <string name="btn_monitor_16_9">Màn hình ngoài (16:9)</string>
+    <string name="btn_monitor_16_10">Màn hình ngoài (16:10)</string>
+    <string name="btn_monitor_21_9">Màn hình siêu rộng (21:9)</string>
+    <string name="notification_channel_name">Giám sát bao da nam châm</string>
+    <string name="notification_channel_description">Giám sát khi màn hình được bật hoặc tắt thủ công</string>
+    <string name="notification_title">Điều khiển bao da đang hoạt động</string>
+    <string name="notification_text">Bao da nam châm đang bị bỏ qua khi màn hình tắt.</string>
+</resources>

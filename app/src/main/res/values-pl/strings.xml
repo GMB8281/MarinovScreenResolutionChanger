@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Klonowanie Ekranu</string>
+    <string name="tile_label">Zmień Rozdzielczość</string>
+    <string name="screen_off_tile_label">Tylko Ekran Zewnętrzny</string>
+    <string name="dialog_title_aspect">Wybierz Proporcje</string>
+    <string name="dialog_title_error">Odmowa Dostępu</string>
+    <string name="root_denied_message">Ta aplikacja wymaga uprawnień roota.</string>
+    <string name="error_resolution">Nie można pobrać rozdzielczości urządzenia.</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_cancel">Anuluj</string>
+    <string name="btn_internal_display">Ekran Wewnętrzny</string>
+    <string name="btn_monitor_16_9">Monitor Zewnętrzny (16:9)</string>
+    <string name="btn_monitor_16_10">Monitor Zewnętrzny (16:10)</string>
+    <string name="btn_monitor_21_9">Monitor Ultrawide (21:9)</string>
+    <string name="notification_channel_name">Monitor Etui Magnetycznego</string>
+    <string name="notification_channel_description">Monitoruje ręczne włączanie lub wyłączanie ekranu</string>
+    <string name="notification_title">Kontrola Etui Aktywna</string>
+    <string name="notification_text">Etui magnetyczne jest ignorowane, gdy ekran jest wyłączony.</string>
+</resources>

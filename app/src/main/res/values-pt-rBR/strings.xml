@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Espelhamento de tela</string>
+    <string name="tile_label">Alterar resolução</string>
+    <string name="screen_off_tile_label">Só tela externa</string>
+    <string name="dialog_title_aspect">Escolha a proporção de exibição</string>
+    <string name="dialog_title_error">Acesso Negado</string>
+    <string name="root_denied_message">Este aplicativo precisa de permissões de superusuário.</string>
+    <string name="error_resolution">Não foi possível obter a resolução do dispositivo.</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_internal_display">Tela interna</string>
+    <string name="btn_monitor_16_9">Monitor externo (16:9)</string>
+    <string name="btn_monitor_16_10">Monitor externo (16:10)</string>
+    <string name="btn_monitor_21_9">Monitor ultrawide (21:9)</string>
+    <string name="notification_channel_name">Monitor da Capa Magnética</string>
+    <string name="notification_channel_description">Monitora quando a tela é ligada ou desligada manualmente</string>
+    <string name="notification_title">Controle da Capa Ativo</string>
+    <string name="notification_text">A capa magnética está sendo ignorada enquanto a tela está desligada.</string>
+</resources>

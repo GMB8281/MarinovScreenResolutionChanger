@@ -2,11 +2,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
-    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
-    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
-    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
 
     <application
         android:allowBackup="true"
@@ -14,37 +13,36 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.EspelhamentoDeTela"
-        tools:targetApi="31">
+        android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
 
         <activity
-            android:name=".MainActivity"
+            android:name=".ui.MainActivity"
             android:exported="true"
-            android:theme="@style/Theme.Transparent">
+            android:theme="@android:style/Theme.Translucent.NoTitleBar">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
 
-        <!-- Registra o Receiver para execução externa -->
-        <receiver
-            android:name=".ResolutionActionReceiver"
-            android:exported="false" />
+        <service
+            android:name=".service.HallMonitorService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
 
         <service
-            android:name=".ResolutionTileService"
+            android:name=".tile.ResolutionTileService"
+            android:exported="true"
             android:icon="@drawable/ic_output_screen"
             android:label="@string/tile_label"
-            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
-            android:exported="true">
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
             <intent-filter>
                 <action android:name="android.service.quicksettings.action.QS_TILE" />
             </intent-filter>
         </service>
 
         <service
-            android:name=".ScreenOffTileService"
+            android:name=".tile.ScreenOffTileService"
             android:exported="true"
             android:icon="@drawable/ic_screen_off"
             android:label="@string/screen_off_tile_label"
@@ -54,11 +52,9 @@
             </intent-filter>
         </service>
 
-        <service
-            android:name=".HallMonitorService"
-            android:exported="false"
-            android:foregroundServiceType="dataSync" />
+        <receiver
+            android:name=".receiver.ResolutionActionReceiver"
+            android:exported="false" />
 
     </application>
-
 </manifest>

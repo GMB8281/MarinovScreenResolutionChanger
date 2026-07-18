@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">การสะท้อนหน้าจอ</string>
+    <string name="tile_label">เปลี่ยนความละเอียด</string>
+    <string name="screen_off_tile_label">หน้าจอภายนอกเท่านั้น</string>
+    <string name="dialog_title_aspect">เลือกอัตราส่วนกว้างยาว</string>
+    <string name="dialog_title_error">การเข้าถึงถูกปฏิเสธ</string>
+    <string name="root_denied_message">แอปนี้ต้องการสิทธิ์ Superuser</string>
+    <string name="error_resolution">ไม่สามารถรับความละเอียดของอุปกรณ์</string>
+    <string name="btn_ok">ตกลง</string>
+    <string name="btn_cancel">ยกเลิก</string>
+    <string name="btn_internal_display">หน้าจอภายใน</string>
+    <string name="btn_monitor_16_9">จอภาพภายนอก (16:9)</string>
+    <string name="btn_monitor_16_10">จอภาพภายนอก (16:10)</string>
+    <string name="btn_monitor_21_9">จอภาพ Ultrawide (21:9)</string>
+    <string name="notification_channel_name">ตรวจสอบเคสแม่เหล็ก</string>
+    <string name="notification_channel_description">ตรวจสอบเมื่อเปิดหรือปิดหน้าจอด้วยตนเอง</string>
+    <string name="notification_title">เปิดใช้งานการควบคุมเคส</string>
+    <string name="notification_text">เคสแม่เหล็กจะถูกละเว้นขณะที่หน้าจอปิดอยู่</string>
+</resources>

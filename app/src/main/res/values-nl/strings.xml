@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Schermreproductie</string>
+    <string name="tile_label">Resolutie wijzigen</string>
+    <string name="screen_off_tile_label">Alleen extern scherm</string>
+    <string name="dialog_title_aspect">Kies beeldverhouding</string>
+    <string name="dialog_title_error">Toegang geweigerd</string>
+    <string name="root_denied_message">Deze app vereist superuser-rechten.</string>
+    <string name="error_resolution">Kon apparaatresolutie niet ophalen.</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_cancel">Annuleren</string>
+    <string name="btn_internal_display">Intern scherm</string>
+    <string name="btn_monitor_16_9">Externe monitor (16:9)</string>
+    <string name="btn_monitor_16_10">Externe monitor (16:10)</string>
+    <string name="btn_monitor_21_9">Ultrawide monitor (21:9)</string>
+    <string name="notification_channel_name">Magnetische hoes monitor</string>
+    <string name="notification_channel_description">Controleert wanneer het scherm handmatig wordt in- of uitgeschakeld</string>
+    <string name="notification_title">Hoesbediening actief</string>
+    <string name="notification_text">De magnetische hoes wordt genegeerd terwijl het scherm is uitgeschakeld.</string>
+</resources>

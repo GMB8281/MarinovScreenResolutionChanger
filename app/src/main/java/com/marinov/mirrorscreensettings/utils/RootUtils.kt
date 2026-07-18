@@ -1,4 +1,4 @@
-package com.marinov.mirrorscreensettings
+package com.marinov.mirrorscreensettings.utils
 
 import android.content.Context
 import android.os.PowerManager
@@ -6,6 +6,7 @@ import android.util.Log
 import java.io.*
 
 object RootUtils {
+
     private const val TAG = "RootUtils"
     private const val PREFS_NAME = "backlight_prefs"
     private const val KEY_LAST_BRIGHTNESS = "last_brightness"
@@ -15,57 +16,88 @@ object RootUtils {
     fun runCommand(command: String): Boolean {
         var process: Process? = null
         var os: DataOutputStream? = null
+        var errorStream: BufferedReader? = null
         return try {
             process = Runtime.getRuntime().exec("su")
             os = DataOutputStream(process.outputStream)
+            errorStream = BufferedReader(InputStreamReader(process.errorStream))
+
             os.writeBytes("$command\n")
             os.writeBytes("exit\n")
             os.flush()
+
             val exitCode = process.waitFor()
-            Log.d(TAG, "runCommand: $command -> exitCode=$exitCode")
+
+            // Captura erros se houver
+            if (exitCode != 0) {
+                val errorOutput = StringBuilder()
+                var line: String?
+                while (errorStream.readLine().also { line = it } != null) {
+                    errorOutput.append(line).append("\n")
+                }
+                Log.e(TAG, "runCommand FAILED: $command -> exitCode=$exitCode, error=${errorOutput.toString().trim()}")
+            } else {
+                Log.d(TAG, "runCommand SUCCESS: $command -> exitCode=$exitCode")
+            }
+
             exitCode == 0
         } catch (e: Exception) {
-            Log.e(TAG, "runCommand error", e)
+            Log.e(TAG, "runCommand exception", e)
             false
         } finally {
-            try {
-                os?.close()
-                process?.destroy()
-            } catch (_: Exception) { }
+            try { os?.close() } catch (_: Exception) {}
+            try { errorStream?.close() } catch (_: Exception) {}
+            try { process?.destroy() } catch (_: Exception) {}
         }
+    }
+
+    // Tornando público para o ResolutionCalculator usar
+    fun runCommandWithOutputPublic(command: String): String? {
+        return runCommandWithOutput(command)
     }
 
     private fun runCommandWithOutput(command: String): String? {
         var process: Process? = null
         var os: DataOutputStream? = null
         var input: BufferedReader? = null
+        var errorStream: BufferedReader? = null
         return try {
             process = Runtime.getRuntime().exec("su")
             os = DataOutputStream(process.outputStream)
+            input = BufferedReader(InputStreamReader(process.inputStream))
+            errorStream = BufferedReader(InputStreamReader(process.errorStream))
+
             os.writeBytes("$command\n")
             os.writeBytes("exit\n")
             os.flush()
-            input = BufferedReader(InputStreamReader(process.inputStream))
+
             val output = StringBuilder()
             var line: String?
             while (input.readLine().also { line = it } != null) {
                 output.append(line).append("\n")
             }
-            process.waitFor()
+
+            val exitCode = process.waitFor()
+
+            if (exitCode != 0) {
+                val errorOutput = StringBuilder()
+                while (errorStream.readLine().also { line = it } != null) {
+                    errorOutput.append(line).append("\n")
+                }
+                Log.e(TAG, "runCommandWithOutput FAILED: $command -> exitCode=$exitCode, error=${errorOutput.toString().trim()}")
+            }
+
             output.toString().trim()
         } catch (e: Exception) {
-            Log.e(TAG, "runCommandWithOutput error", e)
+            Log.e(TAG, "runCommandWithOutput exception", e)
             null
         } finally {
-            try {
-                os?.close()
-                input?.close()
-                process?.destroy()
-            } catch (_: Exception) { }
+            try { os?.close() } catch (_: Exception) {}
+            try { input?.close() } catch (_: Exception) {}
+            try { errorStream?.close() } catch (_: Exception) {}
+            try { process?.destroy() } catch (_: Exception) {}
         }
     }
-
-    // -------------------- Controle da tela --------------------
 
     fun toggleScreen(context: Context): Boolean {
         val backlightPath = findBacklightPath()
@@ -84,6 +116,7 @@ object RootUtils {
                     }
                 }
             }
+
             val blPowerFile = "$backlightPath/bl_power"
             val currentBlPowerStr = runCommandWithOutput("cat $blPowerFile")
             if (currentBlPowerStr != null && currentBlPowerStr.isNotEmpty()) {
@@ -129,8 +162,6 @@ object RootUtils {
         val pm = context.getSystemService(Context.POWER_SERVICE) as PowerManager
         return pm.isInteractive
     }
-
-    // -------------------- Controle do sensor Hall via inhibited --------------------
 
     private fun findHallInputSysfs(): String? {
         val basePath = "/sys/devices/platform/soc/soc:xiaomi_hall/input"

@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Ekran Yansıtma</string>
+    <string name="tile_label">Çözünürlüğü Değiştir</string>
+    <string name="screen_off_tile_label">Sadece Harici Ekran</string>
+    <string name="dialog_title_aspect">En Boy Oranı Seç</string>
+    <string name="dialog_title_error">Erişim Reddedildi</string>
+    <string name="root_denied_message">Bu uygulama süper kullanıcı (root) izni gerektirir.</string>
+    <string name="error_resolution">Cihaz çözünürlüğü alınamadı.</string>
+    <string name="btn_ok">Tamam</string>
+    <string name="btn_cancel">İptal</string>
+    <string name="btn_internal_display">Dahili Ekran</string>
+    <string name="btn_monitor_16_9">Harici Monitör (16:9)</string>
+    <string name="btn_monitor_16_10">Harici Monitör (16:10)</string>
+    <string name="btn_monitor_21_9">Ultrawide Monitör (21:9)</string>
+    <string name="notification_channel_name">Manyetik Kılıf Monitörü</string>
+    <string name="notification_channel_description">Ekranın manuel olarak ne zaman açılıp kapandığını izler</string>
+    <string name="notification_title">Kılıf Kontrolü Aktif</string>
+    <string name="notification_text">Ekran kapalıyken manyetik kılıf yok sayılır.</string>
+</resources>

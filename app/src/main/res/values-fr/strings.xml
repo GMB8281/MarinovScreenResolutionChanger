@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Mise en miroir de l\'écran</string>
+    <string name="tile_label">Changer la résolution</string>
+    <string name="screen_off_tile_label">Écran externe uniquement</string>
+    <string name="dialog_title_aspect">Choisir le format d\'image</string>
+    <string name="dialog_title_error">Accès refusé</string>
+    <string name="root_denied_message">Cette application nécessite des privilèges superutilisateur.</string>
+    <string name="error_resolution">Impossible d\'obtenir la résolution de l\'appareil.</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="btn_internal_display">Écran interne</string>
+    <string name="btn_monitor_16_9">Moniteur externe (16:9)</string>
+    <string name="btn_monitor_16_10">Moniteur externe (16:10)</string>
+    <string name="btn_monitor_21_9">Moniteur ultra-large (21:9)</string>
+    <string name="notification_channel_name">Moniteur de la coque magnétique</string>
+    <string name="notification_channel_description">Surveille lorsque l\'écran est allumé ou éteint manuellement</string>
+    <string name="notification_title">Contrôle de la coque actif</string>
+    <string name="notification_text">La coque magnétique est ignorée lorsque l\'écran est éteint.</string>
+</resources>

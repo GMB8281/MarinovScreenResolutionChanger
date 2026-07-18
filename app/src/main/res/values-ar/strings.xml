@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">انعكاس الشاشة</string>
+    <string name="tile_label">تغيير الدقة</string>
+    <string name="screen_off_tile_label">شاشة خارجية فقط</string>
+    <string name="dialog_title_aspect">اختر نسبة العرض إلى الارتفاع</string>
+    <string name="dialog_title_error">تم رفض الوصول</string>
+    <string name="root_denied_message">يحتاج هذا التطبيق إلى صلاحيات المستخدم المتميز (Root).</string>
+    <string name="error_resolution">تعذر الحصول على دقة الجهاز.</string>
+    <string name="btn_ok">موافق</string>
+    <string name="btn_cancel">إلغاء</string>
+    <string name="btn_internal_display">الشاشة الداخلية</string>
+    <string name="btn_monitor_16_9">شاشة خارجية (16:9)</string>
+    <string name="btn_monitor_16_10">شاشة خارجية (16:10)</string>
+    <string name="btn_monitor_21_9">شاشة فائقة الاتساع (21:9)</string>
+    <string name="notification_channel_name">مراقب الغطاء المغناطيسي</string>
+    <string name="notification_channel_description">يراقب متى يتم تشغيل أو إيقاف الشاشة يدويًا</string>
+    <string name="notification_title">التحكم في الغطاء نشط</string>
+    <string name="notification_text">يتم تجاهل الغطاء المغناطيسي أثناء إيقاف تشغيل الشاشة.</string>
+</resources>

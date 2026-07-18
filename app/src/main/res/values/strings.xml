@@ -1,21 +1,19 @@
 <resources>
-    <string name="app_name">Espelhamento de tela</string>
-    <string name="tile_label">Alterar resolução</string>
-    <string name="screen_off_tile_label">Só tela externa</string>
-
-
-    <string name="dialog_title_resolution">Ajustar resolução da tela</string>
-    <string name="dialog_title_error">Acesso Negado</string>
-    <string name="root_denied_message">Acesso ao root negado. Este aplicativo precisa de permissões de superusuário para alterar a resolução.</string>
-    <string name="root_success">Resolução aplicada com sucesso!</string>
-    <string name="root_failure">Falha ao aplicar resolução.</string>
-
+    <string name="app_name">Screen Mirroring</string>
+    <string name="tile_label">Change Resolution</string>
+    <string name="screen_off_tile_label">External Screen Only</string>
+    <string name="dialog_title_aspect">Choose Aspect Ratio</string>
+    <string name="dialog_title_error">Access Denied</string>
+    <string name="root_denied_message">This app requires superuser permissions.</string>
+    <string name="error_resolution">Could not get device resolution.</string>
     <string name="btn_ok">OK</string>
-    <string name="btn_cancel">Cancelar</string>
-
-    <string name="res_default">Padrão</string>
-    <string name="res_4k">4K (2160p)</string>
-    <string name="res_2k">2K (1440p)</string>
-    <string name="res_1080p">1080p</string>
-    <string name="res_720p">720p</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_internal_display">Internal Display</string>
+    <string name="btn_monitor_16_9">External Monitor (16:9)</string>
+    <string name="btn_monitor_16_10">External Monitor (16:10)</string>
+    <string name="btn_monitor_21_9">Ultrawide Monitor (21:9)</string>
+    <string name="notification_channel_name">Magnetic Cover Monitor</string>
+    <string name="notification_channel_description">Monitors when the screen is manually turned on or off</string>
+    <string name="notification_title">Cover Control Active</string>
+    <string name="notification_text">The magnetic cover is being ignored while the screen is off.</string>
 </resources>

@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">屏幕镜像</string>
+    <string name="tile_label">更改分辨率</string>
+    <string name="screen_off_tile_label">仅外部屏幕</string>
+    <string name="dialog_title_aspect">选择纵横比</string>
+    <string name="dialog_title_error">访问被拒绝</string>
+    <string name="root_denied_message">此应用需要超级用户权限。</string>
+    <string name="error_resolution">无法获取设备分辨率。</string>
+    <string name="btn_ok">确定</string>
+    <string name="btn_cancel">取消</string>
+    <string name="btn_internal_display">内部显示器</string>
+    <string name="btn_monitor_16_9">外部显示器 (16:9)</string>
+    <string name="btn_monitor_16_10">外部显示器 (16:10)</string>
+    <string name="btn_monitor_21_9">超宽显示器 (21:9)</string>
+    <string name="notification_channel_name">磁吸保护壳监控</string>
+    <string name="notification_channel_description">监控屏幕手动开启或关闭的时间</string>
+    <string name="notification_title">保护壳控制已激活</string>
+    <string name="notification_text">屏幕关闭时，磁吸保护壳将被忽略。</string>
+</resources>

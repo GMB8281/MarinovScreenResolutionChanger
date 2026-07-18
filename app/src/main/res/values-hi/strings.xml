@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">स्क्रीन मिररिंग</string>
+    <string name="tile_label">रेज़ोल्यूशन बदलें</string>
+    <string name="screen_off_tile_label">केवल बाहरी स्क्रीन</string>
+    <string name="dialog_title_aspect">आस्पेक्ट रेशियो चुनें</string>
+    <string name="dialog_title_error">एक्सेस अस्वीकृत</string>
+    <string name="root_denied_message">इस ऐप को सुपरयूज़र अनुमतियों की आवश्यकता है।</string>
+    <string name="error_resolution">डिवाइस का रेज़ोल्यूशन प्राप्त नहीं किया जा सका।</string>
+    <string name="btn_ok">ठीक है</string>
+    <string name="btn_cancel">रद्द करें</string>
+    <string name="btn_internal_display">आंतरिक डिस्प्ले</string>
+    <string name="btn_monitor_16_9">बाहरी मॉनिटर (16:9)</string>
+    <string name="btn_monitor_16_10">बाहरी मॉनिटर (16:10)</string>
+    <string name="btn_monitor_21_9">अल्ट्रावाइड मॉनिटर (21:9)</string>
+    <string name="notification_channel_name">मैग्नेटिक कवर मॉनिटर</string>
+    <string name="notification_channel_description">मॉनिटर करता है कि स्क्रीन कब मैन्युअल रूप से चालू या बंद होती है</string>
+    <string name="notification_title">कवर नियंत्रण सक्रिय</string>
+    <string name="notification_text">स्क्रीन बंद होने पर मैग्नेटिक कवर को अनदेखा किया जा रहा है。</string>
+</resources>

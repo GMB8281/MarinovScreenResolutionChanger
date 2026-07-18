@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Pencerminan Layar</string>
+    <string name="tile_label">Ubah Resolusi</string>
+    <string name="screen_off_tile_label">Hanya Layar Eksternal</string>
+    <string name="dialog_title_aspect">Pilih Rasio Aspek</string>
+    <string name="dialog_title_error">Akses Ditolak</string>
+    <string name="root_denied_message">Aplikasi ini memerlukan izin pengguna super (root).</string>
+    <string name="error_resolution">Tidak dapat memperoleh resolusi perangkat.</string>
+    <string name="btn_ok">OKE</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="btn_internal_display">Layar Internal</string>
+    <string name="btn_monitor_16_9">Monitor Eksternal (16:9)</string>
+    <string name="btn_monitor_16_10">Monitor Eksternal (16:10)</string>
+    <string name="btn_monitor_21_9">Monitor Ultrawide (21:9)</string>
+    <string name="notification_channel_name">Monitor Sampul Magnetik</string>
+    <string name="notification_channel_description">Memantau saat layar dihidupkan atau dimatikan secara manual</string>
+    <string name="notification_title">Kontrol Sampul Aktif</string>
+    <string name="notification_text">Sampul magnetik diabaikan saat layar dimatikan.</string>
+</resources>

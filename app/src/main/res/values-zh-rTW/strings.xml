@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">螢幕鏡像</string>
+    <string name="tile_label">更改解析度</string>
+    <string name="screen_off_tile_label">僅外部螢幕</string>
+    <string name="dialog_title_aspect">選擇長寬比</string>
+    <string name="dialog_title_error">存取被拒絕</string>
+    <string name="root_denied_message">此應用程式需要超級使用者權限。</string>
+    <string name="error_resolution">無法取得裝置解析度。</string>
+    <string name="btn_ok">確定</string>
+    <string name="btn_cancel">取消</string>
+    <string name="btn_internal_display">內部顯示器</string>
+    <string name="btn_monitor_16_9">外部顯示器 (16:9)</string>
+    <string name="btn_monitor_16_10">外部顯示器 (16:10)</string>
+    <string name="btn_monitor_21_9">超寬顯示器 (21:9)</string>
+    <string name="notification_channel_name">磁吸保護殼監控</string>
+    <string name="notification_channel_description">監控螢幕手動開啟或關閉的時間</string>
+    <string name="notification_title">保護殼控制已啟用</string>
+    <string name="notification_text">螢幕關閉時，磁吸保護殼將被忽略。</string>
+</resources>

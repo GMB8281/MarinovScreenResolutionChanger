@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">화면 미러링</string>
+    <string name="tile_label">해상도 변경</string>
+    <string name="screen_off_tile_label">외부 화면만</string>
+    <string name="dialog_title_aspect">가로세로 비율 선택</string>
+    <string name="dialog_title_error">접근 거부됨</string>
+    <string name="root_denied_message">이 앱은 슈퍼유저 권한이 필요합니다.</string>
+    <string name="error_resolution">기기 해상도를 가져올 수 없습니다.</string>
+    <string name="btn_ok">확인</string>
+    <string name="btn_cancel">취소</string>
+    <string name="btn_internal_display">내부 디스플레이</string>
+    <string name="btn_monitor_16_9">외부 모니터 (16:9)</string>
+    <string name="btn_monitor_16_10">외부 모니터 (16:10)</string>
+    <string name="btn_monitor_21_9">울트라와이드 모니터 (21:9)</string>
+    <string name="notification_channel_name">마그네틱 커버 모니터</string>
+    <string name="notification_channel_description">화면이 수동으로 켜지거나 꺼질 때 모니터링</string>
+    <string name="notification_title">커버 제어 활성</string>
+    <string name="notification_text">화면이 꺼져 있는 동안 마그네틱 커버가 무시됩니다.</string>
+</resources>

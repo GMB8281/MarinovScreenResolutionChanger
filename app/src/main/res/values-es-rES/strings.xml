@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Duplicar pantalla</string>
+    <string name="tile_label">Cambiar resolución</string>
+    <string name="screen_off_tile_label">Solo pantalla externa</string>
+    <string name="dialog_title_aspect">Elegir relación de aspecto</string>
+    <string name="dialog_title_error">Acceso denegado</string>
+    <string name="root_denied_message">Esta aplicación necesita permisos de superusuario.</string>
+    <string name="error_resolution">No se pudo obtener la resolución del dispositivo.</string>
+    <string name="btn_ok">Aceptar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_internal_display">Pantalla interna</string>
+    <string name="btn_monitor_16_9">Monitor externo (16:9)</string>
+    <string name="btn_monitor_16_10">Monitor externo (16:10)</string>
+    <string name="btn_monitor_21_9">Monitor ultraancho (21:9)</string>
+    <string name="notification_channel_name">Monitor de la funda magnética</string>
+    <string name="notification_channel_description">Monitoriza cuándo la pantalla se enciende o apaga manualmente</string>
+    <string name="notification_title">Control de la funda activo</string>
+    <string name="notification_text">Se ignorará la funda magnética mientras la pantalla esté apagada.</string>
+</resources>
